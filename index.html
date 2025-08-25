@@ -1,0 +1,599 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>South Herald English School & College</title>
+
+    <!-- favicon -->
+    <link rel="shortcut icon" href="./fav.jpg" type="image/x-icon">
+    
+    <!-- bootstrap css -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  
+    <!-- bootstrap icon -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- slik slider css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.css" integrity="sha512-wR4oNhLBHf7smjy0K4oqzdWumd+r5/+6QO/vDda76MW5iug4PT7v86FoEkySIJft3XA0Ae6axhIvHrqwm793Nw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick-theme.css" integrity="sha512-6lLUdeQ5uheMFbWm3CP271l14RsX1xtx+J5x2yeIDkkiBpeVTNhTqijME7GgRKKi6hCqovwCoBTlRBEC20M8Mg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+      .slick-prev:before, .slick-next:before {
+        color: #009915 !important;
+      }
+      .slick-dots li button:before {
+        font-size: 20px !important;
+        color: gray !important;
+      }
+      .slick-dots li.slick-active button:before {
+        color: #009915 !important;
+      }
+    </style>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@400..800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./main.css">
+    
+  
+  </head>
+  <body>
+
+
+<!-- Modal -->
+<div class="modal fade" id="AutoLoadAutoCloseModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button class="btn btn-myprimary zoom-in-out-animation" id="exampleModalLabel" data-bs-dismiss="modal">Admission Now</button>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body m-0 p-0">
+        <img src="./admission1.jpg" alt="image" class="img-fluid rounded-bottom">
+      </div>
+    </div>
+  </div>
+</div>
+
+
+    <style>
+      .notices-container { overflow: hidden; }
+      .notices-list { white-space: nowrap; animation: scroll 15s linear infinite; }
+      @keyframes scroll {
+          0% { transform: translateX(100%); }
+          100% { transform: translateX(-100%); }
+      }
+      @media screen and (max-width:600px) {
+        .notices-container { overflow: hidden; }
+            .notices-list { white-space: nowrap; animation: scroll 10s linear infinite; }
+            @keyframes scroll {
+                0% { transform: translateX(100%); }
+                100% { transform: translateX(-500%); }
+            }
+      }
+    </style>
+
+    <section class="my-navbar">
+      <div class="container-fluid topHeader">
+        <div class="row py-2">
+          <div class="col-md-9 col-8" onmouseover="stopScroll()" onmouseout="startScroll()">
+            <div class="notices-container">
+                <div class="notices-list">
+                  <a  class="text-decoration-none fs-6 text-dark bangla-text">
+                    *** A true beacon of excellence and the pride of South Herald English School and College—congratulations on this remarkable feat!
+                    &nbsp;
+                  </a>
+                </div>
+            </div>
+        </div>
+          <div class="col-md-3 col-4 text-end d-flex justify-content-end gap-3">
+            <a href="" class="topSocialLink" target="_blank"><i class="bi bi-facebook"></i></a>
+            <a href="" class="topSocialLink" target="_blank"><i class="bi bi-youtube"></i></a>
+            <a href="" class="topSocialLink" target="_blank"><i class="bi bi-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+      <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#">
+            <img src="./fav.jpg" alt="logo" srcset="">
+            <span class="d-none d-md-inline">South Herald English School & College</span>
+          </a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <i id="navbar-icon" class="bi bi-list fs-1"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" href="#">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link " href="#about">About</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link " href="#testimonial">Testimonial</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link " href="#blog">Blog</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link " href="#contact">Contact</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </section>
+
+    <div id="carouselExampleCaptions" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-touch="true" data-bs-pause="false">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="3" aria-label="Slide 4"></button>
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="4" aria-label="Slide 5"></button>
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="5" aria-label="Slide 6"></button>
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="6" aria-label="Slide 7"></button>
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="7" aria-label="Slide 8"></button>
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="8" aria-label="Slide 9"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active" data-bs-interval="3000" style="background-image: url('./slider01.jpg');">
+          <div class="carousel-caption d-none">
+            <h5 class="display-1 fw-bold">First slide label</h5>
+            <p class="fs-2 fw-bold">Some representative placeholder content for the first slide.</p>
+          </div>
+        </div>
+        <div class="carousel-item" data-bs-interval="3000" style="background-image: url('./slider02.jpg');">
+          <div class="carousel-caption d-none">
+            <h5 class="display-1 fw-bold">Second slide label</h5>
+            <p class="fs-2 fw-bold">Some representative placeholder content for the second slide.</p>
+          </div>
+        </div>
+        <div class="carousel-item" data-bs-interval="3000" style="background-image: url('./slider03.jpg');">
+          <div class="carousel-caption d-none">
+            <h5 class="display-1 fw-bold">Third slide label</h5>
+            <p class="fs-2 fw-bold">Some representative placeholder content for the third slide.</p>
+          </div>
+        </div>
+        <div class="carousel-item" data-bs-interval="3000" style="background-image: url('./slider04.jpg');">
+          <div class="carousel-caption d-none">
+            <h5 class="display-1 fw-bold">Third slide label</h5>
+            <p class="fs-2 fw-bold">Some representative placeholder content for the third slide.</p>
+          </div>
+        </div>
+        <div class="carousel-item" data-bs-interval="3000" style="background-image: url('./slider05.jpg');">
+          <div class="carousel-caption d-none">
+            <h5 class="display-1 fw-bold">Third slide label</h5>
+            <p class="fs-2 fw-bold">Some representative placeholder content for the third slide.</p>
+          </div>
+        </div>
+        <div class="carousel-item" data-bs-interval="3000" style="background-image: url('./slider06.jpg');">
+          <div class="carousel-caption d-none">
+            <h5 class="display-1 fw-bold">Third slide label</h5>
+            <p class="fs-2 fw-bold">Some representative placeholder content for the third slide.</p>
+          </div>
+        </div>
+        <div class="carousel-item" data-bs-interval="3000" style="background-image: url('./slider07.jpg');">
+          <div class="carousel-caption d-none">
+            <h5 class="display-1 fw-bold">Third slide label</h5>
+            <p class="fs-2 fw-bold">Some representative placeholder content for the third slide.</p>
+          </div>
+        </div>
+        <div class="carousel-item" data-bs-interval="3000" style="background-image: url('./slider08.jpg');">
+          <div class="carousel-caption d-none">
+            <h5 class="display-1 fw-bold">Third slide label</h5>
+            <p class="fs-2 fw-bold">Some representative placeholder content for the third slide.</p>
+          </div>
+        </div>
+        <div class="carousel-item" data-bs-interval="3000" style="background-image: url('./slider09.jpg');">
+          <div class="carousel-caption d-none">
+            <h5 class="display-1 fw-bold">Third slide label</h5>
+            <p class="fs-2 fw-bold">Some representative placeholder content for the third slide.</p>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-control-button">
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </div>
+    
+    <section id="stat" class="stat py-5 my-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 mb-md-5 mb-3">
+            <h1 class="text-center sectionHeading">Achievements That Inspire</h1>
+          </div>
+        </div>
+        <div class="row">
+
+          <div class="col-md-3 text-center mb-md-0 mb-5">
+            <h3 class="fs-1"><span class="counter" data-target="7777">0</span> +</h3>
+            <p class="fs-5">project Completed</p>
+          </div>
+          <div class="col-md-3 text-center mb-md-0 mb-5">
+            <h3 class="fs-1"><span class="counter" data-target="15.555">0</span></h3>
+            <p class="fs-5">Clients</p>
+          </div>
+          <div class="col-md-3 text-center mb-md-0 mb-5">
+            <h3 class="fs-1"><span class="counter" data-target="90">0</span> %</h3>
+            <p class="fs-5">Success Rate</p>
+          </div>
+          <div class="col-md-3 text-center mb-0">
+            <h3 class="fs-1"><span class="counter" data-target="46">0</span></h3>
+            <p class="fs-5">On going projects</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="py-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 mb-md-5 mb-3">
+            <h1 class="text-center sectionHeading">Passion for Excellence, Commitment to Results</h1>
+          </div>
+        </div>
+        <div class="row align-items-center justify-content-center">
+          <div class="col-md-7">
+            <video class="aboutVideoLink" controls>
+              <source src="./aboutVideo.mp4" type="video/mp4">
+              <source src="./aboutVideo.mp4" type="video/ogg">
+              Your browser does not support the video tag.
+            </video>
+          </div>
+          <div class="col-md-5">
+            <p class="aboutDetail mb-0">It’s a teaching Institute which situated southern part of Bangladesh since 1992.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonial" class="py-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 mb-md-5 mb-3">
+            <h1 class="text-center sectionHeading">Transforming Dreams into Reality</h1>
+          </div>
+        </div>
+        <div class="row justify-content-center">
+          <div class="col-md-12 col-9">
+            <div class="row">
+
+              <div class="slider-one">
+    
+              <div class="col-md-4 px-md-2 px-0">
+                <div class="testimonialBox">
+                  <div class="testimonialImage" style="background-image: url('./t1.webp');"></div>
+                  <div class="">
+                    <h5 class="my-0 py-0">Abdullah al-Mamun</h5>
+                    <span class="fs-6">Oxford University Student</span>
+                  </div>
+                  <div class="testimonialDetail">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem rerum obcaecati unde iure nostrum magni tempora nihil voluptas eius, consequatur, molestiae ad distinctio accusantium, autem nisi recusandae dolorem quis fugit!</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4 px-md-2 px-0">
+                <div class="testimonialBox">
+                  <div class="testimonialImage" style="background-image: url('./t2.jpg');"></div>
+                  <div class="">
+                    <h5 class="my-0 py-0">Abdullah al-Mamun</h5>
+                    <span class="fs-6">Oxford University Student</span>
+                  </div>
+                  <div class="testimonialDetail">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quos reiciendis quo recusandae laboriosam neque facere non quae rem officiis tenetur?</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4 px-md-2 px-0">
+                <div class="testimonialBox">
+                  <div class="testimonialImage" style="background-image: url('./t3.jpg');"></div>
+                  <div class="">
+                    <h5 class="my-0 py-0">Abdullah al-Mamun</h5>
+                    <span class="fs-6">Oxford University Student</span>
+                  </div>
+                  <div class="testimonialDetail">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati eius sapiente asperiores quaerat placeat quibusdam.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4 px-md-2 px-0">
+                <div class="testimonialBox">
+                  <div class="testimonialImage" style="background-image: url('./t4.jpg');"></div>
+                  <div class="">
+                    <h5 class="my-0 py-0">Abdullah al-Mamun</h5>
+                    <span class="fs-6">Oxford University Student</span>
+                  </div>
+                  <div class="testimonialDetail">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo temporibus odit maiores deleniti amet sint sapiente sit repellendus consequatur officia fugit tenetur, cum dolorem vitae quia corporis est cupiditate voluptate!</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4 px-md-2 px-0">
+                <div class="testimonialBox">
+                  <div class="testimonialImage" style="background-image: url('./t5.jpeg');"></div>
+                  <div class="">
+                    <h5 class="my-0 py-0">Abdullah al-Mamun</h5>
+                    <span class="fs-6">Oxford University Student</span>
+                  </div>
+                  <div class="testimonialDetail">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Maiores, optio, esse laboriosam similique, cupiditate in facilis eum odio magni ipsam quo sed? Fuga consequuntur nulla, possimus vitae, nostrum, officia harum repudiandae aspernatur sit nihil laudantium.</p>
+                  </div>
+                </div>
+              </div>
+    
+              </div>
+    
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="callAction" class="">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-12"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="py-5">
+      <div class="container">
+        <div class="row justify-content-center align-items-center">
+          <div class="col-md-8 mb-4 mb-md-0">
+            <iframe class="mapLink" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d631.5919198581108!2d89.54600040630785!3d22.820423665852353!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39ff9aa923952b53%3A0x621b8d9c90adc68!2sSouth%20Herald%20English%20School%20and%20College!5e0!3m2!1sen!2sbd!4v1734665338859!5m2!1sen!2sbd" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+          <div class="col-md-4">
+            <form action="" class="card px-3 py-5">
+              <div class="row">
+                <div class="col-12 mb-md-5 mb-3">
+                  <h1 class="text-center sectionHeading fs-2">Connect with Us</h1>
+                </div>
+              </div>
+              <div class="row">
+                <div class="col-12 mb-3">
+                  <input type="text" name="name" id="name" class="form-control" placeholder="Enter Your Name" required>
+                </div>
+                <div class="col-12 mb-3">
+                  <input type="email" name="email" id="email" class="form-control" placeholder="Enter Your Email" required>
+                </div>
+                <div class="col-12 mb-3">
+                  <textarea name="message" rows="3" cols="33" id="message" class="form-control" placeholder="Write Your Message" required></textarea>
+                </div>
+                <div class="col-12">
+                  <button class="btn btn-myprimary d-block w-100">Send Now</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="blog" class="py-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 mb-md-5 mb-3">
+            <h1 class="text-center sectionHeading">Upcoming Events & Celebrations</h1>
+          </div>
+        </div>
+        <div class="row">
+
+          <div class="col-md-4 mb-5 mb-md-0">
+            <div class="blogBox">
+              <div class="blogImage" style="background-image: url('./blog1.jpg');"></div>
+              <div class="blogDetail">
+                <p class="mb-0 mt-3 fs-14">25 DEC 2024</p>
+                <a href="">Lorem ipsum dolor sit amet, consectetur adipisicing elit.</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 mb-5 mb-md-0">
+            <div class="blogBox">
+              <div class="blogImage" style="background-image: url('./blog2.jpg');"></div>
+              <div class="blogDetail">
+                <p class="mb-0 mt-3 fs-14">25 DEC 2024</p>
+                <a href="">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Cumque, laboriosam!</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="blogBox">
+              <div class="blogImage" style="background-image: url('./blog3.avif');"></div>
+              <div class="blogDetail">
+                <p class="mb-0 mt-3 fs-14">25 DEC 2024</p>
+                <a href="">Lorem ipsum dolor sit amet.</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">
+        <div class="row">
+          <div class="col-md-12 text-center pb-5 pb-md-3 pt-3">
+            All right reserved <a href="" class="companyTitle" target="_blank">SHESC</a>.
+            Design with love © <a href="" class="companyTitle" target="_blank">Best Solution BD</a> 
+          </div>
+        </div>
+      </div>
+    </footer>
+
+
+    <a href="tel:+8801962451640" id="leftCallToAction" class=""><i class="bi bi-telephone-fill"></i></a>
+    <a href="#" id="scrollToTop" class=""><i class="bi bi-arrow-up"></i></a>
+
+    <!-- bootstrap js -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  
+    <!-- NAVBAR SCROLL HIDE SHOW START -->
+    <script>
+      let lastScrollTop = 0;
+      const navbar = document.querySelector('.my-navbar');
+      window.addEventListener('scroll', () => {
+        const currentScroll = window.pageYOffset || document.documentElement.scrollTop;
+        if (currentScroll > lastScrollTop && currentScroll > 50) {
+          // Scrolling down
+          navbar.style.top = '-90px';  // Hide navbar
+        } else {
+          // Scrolling up
+          navbar.style.top = '0';  // Show navbar
+        }
+        lastScrollTop = currentScroll <= 0 ? 0 : currentScroll;  // Prevent negative scrolling
+      });
+    </script>
+    <!-- NAVBAR SCROLL HIDE SHOW END -->
+    
+    <script>
+      document.addEventListener('DOMContentLoaded', function() {
+        const navbarToggler = document.querySelector('.navbar-toggler');
+        const navbarIcon = document.getElementById('navbar-icon');
+        navbarToggler.addEventListener('click', function() {
+          navbarIcon.classList.toggle('bi-list');
+          navbarIcon.classList.toggle('bi-x-lg');
+        });
+      });
+    </script>
+  
+    <script>
+      document.querySelectorAll('.nav-link').forEach(link => {
+        link.addEventListener('click', () => {
+          const navbarCollapse = document.querySelector('.navbar-collapse');
+          const navbarToggler = document.querySelector('.navbar-toggler');
+          if (navbarCollapse.classList.contains('show')) {
+            navbarToggler.click();
+          }
+        });
+      });
+    </script>   
+
+  
+
+
+  <!-- JavaScript -->
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+  
+  <script>
+    $(document).ready(function() {
+      $('#AutoLoadAutoCloseModal').modal('show');
+      // setTimeout(function() {
+      //   $('#AutoLoadAutoCloseModal').modal('hide');
+      // }, 5000);
+    });
+  </script>
+
+
+  <!-- slik slider js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-migrate/3.5.2/jquery-migrate.min.js" integrity="sha512-BzvgYEoHXuphX+g7B/laemJGYFdrq4fTKEo+B3PurSxstMZtwu28FHkPKXu6dSBCzbUWqz/rMv755nUwhjQypw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.js" integrity="sha512-HGOnQO9+SP1V92SrtZfjqxxtLmVzqZpjFFekvzZVWoiASSQgSr4cw9Kqd2+l8Llp4Gm0G8GIFJ4ddwZilcdb8A==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script>
+
+    // slider one
+    $(document).ready(function(){
+      $('.slider-one').slick({
+
+        dots: true,
+        arrows: true,
+
+        infinite: true,
+        speed: 300,
+
+        slidesToShow: 3,
+        slidesToScroll: 1,
+
+        autoplay: true,
+        autoplaySpeed: 3000,
+
+        responsive: [
+          {
+            breakpoint: 1024,
+            settings: {
+              slidesToShow: 3,
+            }
+          },
+          {
+            breakpoint: 600,
+            settings: {
+              slidesToShow: 1,
+            }
+          }
+        ]
+
+      });
+    });
+  
+  
+  </script>
+
+
+  
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const counters = document.querySelectorAll('.counter');
+    const statSection = document.querySelector('#stat');
+    let started = false; // To prevent multiple triggers
+
+    // Function to update counters
+    const startCounters = () => {
+      counters.forEach(counter => {
+        const target = parseFloat(counter.getAttribute('data-target'));
+        const isDecimal = target % 1 !== 0;
+        const increment = target / 200; // Adjust speed by changing 200
+        
+        let count = 0;
+
+        const updateCounter = () => {
+          count += increment;
+          if (count >= target) {
+            counter.textContent = isDecimal ? target.toFixed(3) : target;
+          } else {
+            counter.textContent = isDecimal ? count.toFixed(3) : Math.floor(count);
+            requestAnimationFrame(updateCounter);
+          }
+        };
+
+        updateCounter();
+      });
+    };
+
+    // Intersection Observer to detect when section is in view
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting && !started) {
+          started = true; // Ensure it only runs once
+          startCounters();
+        }
+      });
+    }, {
+      threshold: 0.5 // Trigger when 50% of the section is visible
+    });
+
+    observer.observe(statSection);
+  });
+</script>
+
+
+  </body>
+</html>
